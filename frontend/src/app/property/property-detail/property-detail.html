@@ -1,0 +1,8 @@
+<div class="property-detail-container" *ngIf="property">
+	<h2>{{ property.title }}</h2>
+	<p>{{ property.description }}</p>
+	<p>Location: {{ property.location }}</p>
+	<p>Price: ${{ property.price }}</p>
+	<a routerLink="/properties">Back to List</a>
+</div>
+<div *ngIf="error" class="error">{{ error }}</div>

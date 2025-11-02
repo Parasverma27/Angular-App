@@ -1,0 +1,12 @@
+<div class="property-list-container">
+	<h2>Property Listings</h2>
+	<a routerLink="/properties/new">Add Property</a>
+	<div *ngIf="error" class="error">{{ error }}</div>
+	<ul>
+		<li *ngFor="let property of properties">
+			<a [routerLink]="['/properties', property._id]">{{ property.title }} - {{ property.location }} - ${{ property.price }}</a>
+			<button (click)="editProperty(property._id)">Edit</button>
+			<button (click)="deleteProperty(property._id)">Delete</button>
+		</li>
+	</ul>
+</div>
